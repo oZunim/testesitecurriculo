@@ -1,0 +1,143 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    background: rgb(255, 253, 242);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+h1 {
+    text-align: center;
+    font-size: 50px;
+}
+
+:root {
+    --vermelho: rgb(214, 22, 22);
+    --verdeCheck:rgb(0, 110, 0);
+    --verdeBlank: rgb(0, 149, 0);
+    --verdeBackground: rgba(171, 255, 171, 0.8); 
+}
+
+header {
+    display: flex;
+    flex-flow: row wrap;
+    height: 100px;
+    width: 80%;
+    margin: auto auto;
+}
+footer {
+    margin-top: 300px;
+}
+
+.texto {
+    width: 80%;
+    font-size: 25px;
+    border: 2px solid black;
+    border-right: none;
+    padding-left: 3%;
+}
+
+.add {
+    width: 20%;
+    background: var(--verdeCheck);
+    border: 2px rgb(0, 66, 0) solid;
+    font-weight: bold;
+    font-size: 30;
+    transition: background 1s;
+}
+.add:hover {
+    background: var(--verdeBlank);
+}
+
+#mainAreaLista {
+    width: 80%;
+    display: flex;
+    flex-flow: row wrap;
+    margin: 5% auto;
+    height:100px;
+    justify-content: center;
+}
+
+.item {
+    display: flex;
+    flex-flow: row wrap;
+    height: 80%;
+    width: 100%;
+    justify-content: center;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 10px 36px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px;
+    margin-bottom: 3%;
+    background-color: white;
+}
+
+
+
+.iconeLista {
+    flex: 10%;
+    background: url(../resources/images/blank.svg) center;
+    background-repeat: no-repeat ;
+    background-size: 50%;
+    cursor: pointer;
+    transition: background-image 1s;
+}
+
+.iconeLista:hover {
+    background-image:url(../resources/images/help.svg);
+} 
+
+
+.itemLista {
+    padding-left: 1%;
+    flex: 75%;
+    display: flex;
+    font: 400;
+    font-size: 22px;
+    flex-flow: row wrap;
+    overflow: auto;
+    cursor: pointer;
+}
+.itemLista p {
+    margin: auto 0;
+    padding: 1%;
+}
+
+
+.deleteLista {
+    background: var(--vermelho) url(../resources/images/trash.svg) center;
+    background-repeat: no-repeat;
+    flex: 15%;
+    border: 1px pink solid;
+    background-size: 40%;
+    cursor: pointer;
+}
+
+.ok .itemLista {
+    opacity: 0.8;
+    background: var(--verdeBackground) ;
+}
+
+.ok .iconeLista{
+    background-image:url(../resources/images/check.svg);
+    background-color: var(--verdeCheck);
+}
+
+.ok .deleteLista {
+    --vermelho: rgb(250, 24, 24);
+    background-size: 50%;
+}
+
+
+.voltar {
+    position: fixed;
+    width: 8%;
+    top: 2%;
+    text-decoration: none;
+    background: rgb(88, 88, 88);
+    color: white;
+    border: 1px black solid;
+    border-radius: 10%;
+    text-align: center;
+    padding: 1%
+}

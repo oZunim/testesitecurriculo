@@ -1,0 +1,224 @@
+:root {
+    --uppermenu-bg: rgb(233, 237, 255); 
+    --uppermenu-border: rgb(177, 177, 177);
+    --main-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    --section-bg: rgb(149, 149, 149);
+    --uppermenu-hover: rgb(142, 171, 236);
+    --dropdown-hover: rgb(224, 205, 234);
+    --delay-uppermenu-hover: background 0.75s;
+}
+
+* {
+  box-sizing: border-box; 
+}
+body {  
+    margin: 0;
+    overflow-x: auto;
+    background: url(../resources/background-images/nuvem.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.blank {
+    visibility: hidden;
+}
+
+.containerMain { /*corpo principal*/
+    width: 60%;
+    margin: 10% 0 0 10%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    height: auto;
+}  
+.uppermenu {  /*bloco com nav e titulo*/
+    border: 10px groove var(--uppermenu-border);
+    background-color: var(--uppermenu-bg);
+    box-shadow: var(--main-shadow);
+}
+
+header.uppermenu {
+    border-bottom: none;   
+    text-align: center;
+    font-size: 50px;
+    border-radius:8px 8px 0 0;
+    height: auto;
+}
+nav.uppermenu{
+    height:auto; 
+    border-radius: 0 0 8px 8px; 
+}
+
+.uppermenu ul {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-flow: row wrap;
+    list-style: none;
+    justify-content: center;
+}
+
+.uppermenu li {
+    flex: 1 1 25%;
+    transition: var(--delay-uppermenu-hover);
+}
+.uppermenu li a {
+    text-decoration: none;
+    color: black;
+    display: block;
+    padding: 20px;
+    text-align: center;
+}
+.uppermenu li:hover { 
+    background: var(--uppermenu-hover);
+}
+
+.extraBtn {
+    position: relative; /*habilita dropdown*/
+}
+.extraBtn:hover .dropdownExtra ul {
+    display: flex;
+} 
+
+.dropdownExtra ul{
+    display: none;
+    position: absolute;
+    flex-flow: column wrap;
+    left: 100%;
+    bottom: 0%;
+    height: auto;
+    border-left: 3px;
+    border: 8px groove var(--uppermenu-border);
+    border-radius:1%;
+    background: var(--uppermenu-bg);
+    width: 100%;
+}
+
+.dropdownExtra li:hover {
+    background: var(--dropdown-hover);
+}
+
+.conteudo {
+    background-color: var(--uppermenu-bg);
+    margin-top: 8%;
+    height: auto;
+    box-shadow: var(--main-shadow);
+    display: flex;
+    flex-flow: row wrap;
+    position: relative;
+}
+ 
+.conteudoImg1 {
+    background: url(../resources/images/pc-no-gato.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 30%;
+    height: 200px;
+    margin: 1%;
+}
+
+.texto1, .texto2 {
+    width: 65%;
+    margin-left: 3%;
+    font-size: 1.5rem;
+    
+}
+
+.texto1, .conteudoImg1 {
+    margin-bottom: 5%;
+}
+
+.conteudoImg2 {
+    background: url(../resources/images/gato-no-pc.gif);
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 30%;
+    height: 200px;
+    position: absolute;
+    right: 0;
+    bottom: 1%;
+    
+}
+
+.sidebar {
+    position: absolute;
+    right: 0;
+    top: 20%;
+    background: var(--uppermenu-bg);
+    width: 15%;
+    height: 150px;
+    border: 5px groove black;
+}
+
+.player {
+  
+    height: 100%;
+    border-bottom: 6px black groove;
+    box-shadow: var(--main-shadow);
+    display: flex;
+    flex-flow: column wrap;
+}
+
+.playBtn, .muteBtn {
+    width: 50%;
+    height: 50%;
+    border: none;
+    transition: background-color 1s;
+    border-left: 2px solid black;
+    background-color: var(--uppermenu-bg);
+    cursor: pointer;
+}
+
+.playBtn:hover, .muteBtn:hover {
+    background-color: rgb(181, 181, 181);  
+}
+
+.playBtn, .muteBtn, .iconePlayer {
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.playBtn {
+    background-image: url(../resources/images/play.svg);
+}
+
+.muteBtn {
+    background-image: url(../resources/images/volume-on.svg);
+}
+
+.iconePlayer {
+    height: 100%;
+    width: 50%;
+    background-image: url(../resources/images/musga.png); 
+    background-size: contain;
+    animation-name: rotation;
+    animation-duration: 3s;
+    animation-play-state: rotation;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+
+}
+
+
+
+
+@keyframes rotation {
+from {
+    transform: rotate(0)
+}
+to {
+    transform: rotate(360deg);
+} 
+}
+
+
+
+footer {
+    font-size: 1rem;
+    margin-top: 500px;
+    padding: 1%;
+    font-style: italic;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
